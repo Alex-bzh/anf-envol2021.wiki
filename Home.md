@@ -4,7 +4,7 @@ Vous trouverez ci-dessous les informations essentielles pour installer et config
 
 ## Git
 
-
+Il s’agit d’un logiciel de versionnage qui permet notamment de récupérer le dépôt des sources. L’installation du *package* depuis le [site officiel](https://git-scm.com/downloads) mettra à disposition la commande `git`.
 
 ## Node.js
 
