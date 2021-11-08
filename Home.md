@@ -18,10 +18,17 @@ Si *Node.js* est absent ou si vous disposez d’une version inférieure à 14.x,
 
 L’installation de *Node.js* mettra à disposition deux utilitaires : `node` pour exécuter des scripts *Node.js* et `npm` (*Node Package Manager*) pour gérer les extensions.
 
-## MySQL (ou MariaDB)
+## MariaDB (ou MySQL)
+
+Pour la dernière partie des TDs, vous aurez besoin d’un système de gestion de bases de données relationnelles. Nous recommandons *MariaDB*, mais un logiciel comme *MySQL* fera tout aussi bien l’affaire.
 
 ### MacOs
 
+Pour installer 
 ```
 brew install mariadb
+```
+
+```
+mysql.server start
 ```
