@@ -38,3 +38,7 @@ Pour exécuter MariaDB :
 ```
 sudo mysql -u root
 ```
+
+### Linux et Windows
+
+Téléchargez simplement l’installateur sur le site officiel [https://mariadb.org/download/](https://mariadb.org/download/).
