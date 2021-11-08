@@ -24,11 +24,17 @@ Pour la dernière partie des TDs, vous aurez besoin d’un système de gestion d
 
 ### MacOs
 
-Pour installer 
+Pour installer :
 ```
 brew install mariadb
 ```
 
+Pour lancer le service MariaDB :
 ```
 mysql.server start
+```
+
+Pour exécuter MariaDB :
+```
+sudo mysql -u root
 ```
