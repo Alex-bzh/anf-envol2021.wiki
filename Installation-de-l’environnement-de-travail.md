@@ -1,0 +1,19 @@
+Vous trouverez ci-dessous les informations essentielles pour installer et configurer votre environnement de travail.
+
+# Git
+
+
+
+# Node.js
+
+Vérifiez la version de *Node.js* installée sur votre système avec la commande :
+
+```shell
+node --version
+```
+
+Si *Node.js* est absent ou si vous disposez d’une version inférieure à 14.x, mettez-le à jour ou téléchargez un *package* à jour sur [le site de *Node.js*](https://nodejs.org/).
+
+# Express.js
+
+# MySQL (ou MariaDB)
